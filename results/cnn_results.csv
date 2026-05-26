@@ -1,0 +1,5 @@
+dataset,architecture,lr,batch_size,weight_decay,val_accuracy,test_accuracy,runtime,best_epoch
+MNIST,simple,0.001,128,0,0.9859,0.9854,1086.93,16
+MNIST,enhanced,0.001,32,0.0001,0.9924,0.9925,256.29,9
+CIFAR10,simple,0.001,64,0.0001,0.6552,0.6437,639.89,20
+CIFAR10,enhanced,0.001,64,0.005,0.759,0.7363,366.1,17

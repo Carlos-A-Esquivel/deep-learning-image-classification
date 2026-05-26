@@ -1,0 +1,7 @@
+dataset,architecture,lr,batch_size,optimizer,dropout,val_accuracy,test_accuracy,runtime,best_epoch
+MNIST,shallow,0.001,64,Adam,0.2,0.9774,0.9781,798.73,22
+MNIST,medium,0.001,32,Adam,0.2,0.9816,0.9826,509.38,24
+MNIST,deep,0.001,64,Adam,0.2,0.9817,0.984,810.92,23
+CIFAR10,shallow,0.0001,64,Adam,0.2,0.542,0.5361,1366.32,27
+CIFAR10,medium,0.0001,64,Adam,0.2,0.5724,0.5731,1414.63,22
+CIFAR10,deep,0.0001,32,Adam,0.2,0.5634,0.564,1602.43,33
